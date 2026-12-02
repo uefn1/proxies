@@ -1,0 +1,22 @@
+proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
+proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
+socks4://174.77.111.197:4145,174.77.111.197,US,4140,0,,,speed_failed,"curl: (60) SSL certificate OpenSSL verify result: self-signed certificate in certificate chain (19)
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.",1796238172
+socks5://104.222.242.132:20167,69.87.200.101,US,671,1048576,1135.03,7.391,ok,,1796238170
+socks5://104.222.245.104:20000,104.221.130.90,US,1587,1048576,1640.10,5.115,ok,,1796238168
+socks5://107.174.30.92:1080,107.174.30.92,US,3136,1048576,2914.75,2.878,ok,,1796238168
+socks5://111.119.162.248:10942,47.90.176.29,US,6687,1048576,20846.28,0.402,ok,,1796238249
+socks5://138.2.216.186:1080,138.2.216.186,US,782,1048576,210.70,39.813,ok,,1796238197
+socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,659,1048576,879.26,9.540,ok,,1796238220
+socks5://154.23.242.244:1080,154.23.242.244,US,3203,1048576,8220.18,1.020,ok,,1796238198
+socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,153,1048576,177.79,47.184,ok,,1796238200
+socks5://209.97.150.167:1080,2604:a880:800:c1::17c:9001,US,206,1048576,138.60,60.523,ok,,1796238200
+socks5://216.51.177.106:1080,216.51.177.106,US,4725,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238199
+socks5://24.121.176.155:1080,24.121.176.155,US,3920,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796238168
+socks5://45.61.188.134:44499,45.61.188.134,US,295,1048576,849.15,9.879,ok,,1796238168
+socks5://64.62.182.172:1080,64.62.182.170,US,7682,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238168
+socks5://68.104.184.104:1080,68.104.184.104,US,3213,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238168

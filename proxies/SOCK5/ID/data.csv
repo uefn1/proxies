@@ -1,0 +1,16 @@
+proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
+proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
+socks5://103.119.237.60:1080,103.119.237.60,ID,3332,0,,,speed_failed,"curl: (97) Failed to receive SOCKS response, proxy closed connection",1796238551
+socks5://103.174.122.197:8199,103.174.122.206,ID,4131,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238527
+socks5://103.18.78.156:1080,43.252.237.169,ID,7380,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238569
+socks5://103.189.63.149:53053,103.189.63.149,ID,2786,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238527
+socks5://103.191.218.162:69,103.191.218.162,ID,6861,1048576,6297.18,1.332,ok,,1796238621
+socks5://103.236.190.197:1080,103.236.188.103,ID,2724,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238560
+socks5://103.240.68.154:1080,103.240.68.154,ID,4785,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238549
+socks5://103.36.11.18:8199,103.36.11.18,ID,1588,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238527
+socks5://103.76.149.140:1080,103.76.149.140,ID,3710,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238560
+socks5://110.76.144.112:1080,110.76.144.112,ID,1859,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238548
+socks5://165.101.43.43:1080,165.101.43.43,ID,4885,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238603
+socks5://192.232.48.27:1080,192.232.48.27,ID,3678,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796238579
+socks5://36.92.193.99:1080,36.92.193.99,ID,7692,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 252649 out of 1048576 bytes received,1796238552
+socks5://36.93.226.203:1080,36.93.226.203,ID,1812,1048576,8486.49,0.988,ok,,1796238592
