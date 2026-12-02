@@ -20,6 +20,11 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # Fetch the branch ref explicitly instead of asking git to fetch
+          # the event SHA directly (which can fail as "couldn't find remote ref").
+          ref: main
+          fetch-depth: 1
 
       - name: Install Rust stable
         uses: dtolnay/rust-toolchain@stable
@@ -41,5 +46,5 @@ jobs:
             echo "No generated proxy data changes."
           else
             git commit -m "Update country-sorted proxy lists and speed data"
-            git push
+            git push origin HEAD:main
           fi
