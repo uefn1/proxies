@@ -1,0 +1,45 @@
+name: Proxy country split and speed test
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: proxy-country-benchmark
+  cancel-in-progress: false
+
+jobs:
+  benchmark:
+    name: Detect exit country and benchmark proxies
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust build
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run concurrent proxy checks
+        run: cargo run --release
+
+      - name: Commit country folders
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A proxies/All proxies/SOCK5
+          if git diff --cached --quiet; then
+            echo "No generated proxy data changes."
+          else
+            git commit -m "Update country-sorted proxy lists and speed data"
+            git push
+          fi
