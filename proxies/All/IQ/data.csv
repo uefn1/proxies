@@ -1,3 +1,3 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://130.255.95.177:4080,130.255.95.177,IQ,5525,1048576,7881.36,1.064,ok,,1796238200
+socks5://130.255.95.177:4080,130.255.95.177,IQ,1722,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1796258592
