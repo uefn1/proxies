@@ -1,5 +1,8 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://57.128.249.250:9052,143.20.64.246,NL,6313,1048576,2359.68,3.555,ok,,1796390395
-socks5://5.255.117.250:1080,5.255.117.250,NL,1781,1048576,1290.06,6.502,ok,,1796390386
-socks5://95.31.115.101:9150,192.42.116.111,NL,4099,1048576,5689.92,1.474,ok,,1796390526
+socks4://37.18.73.60:5566,192.42.116.14,NL,1854,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396067
+socks5://158.101.8.92:1080,192.42.116.59,NL,6696,0,,,speed_failed,"curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0",1796396077
+socks5://209.250.236.82:10801,188.215.81.136,NL,7872,0,,,speed_failed,curl: (28) Connection timed out after 8000 milliseconds,1796396052
+socks5://37.9.4.101:1088,167.71.6.59,NL,1149,1048576,1725.71,4.861,ok,,1796396133
+socks5://5.255.113.177:1080,5.255.113.177,NL,637,1048576,988.15,8.489,ok,,1796396075
+socks5://5.255.117.250:1080,5.255.117.250,NL,1677,1048576,2995.99,2.800,ok,,1796396051

@@ -1,6 +1,6 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://158.101.152.7:7890,158.101.152.7,JP,2516,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796390408
-socks5://138.3.218.141:54261,138.3.218.141,JP,2826,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796390430
-socks5://158.101.152.7:7890,158.101.152.7,JP,1617,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 380608 out of 1048576 bytes received,1796390419
-socks5://160.251.176.185:1080,2400:8500:2002:3165:160:251:176:185,JP,4868,1048576,4993.92,1.680,ok,,1796390388
+socks4://158.101.152.7:7890,158.101.152.7,JP,1049,1048576,26307.70,0.319,ok,,1796396070
+socks5://139.162.78.109:1080,2400:8902::f03c:91ff:fe81:4cc2,JP,904,1048576,1756.70,4.775,ok,,1796396083
+socks5://158.101.152.7:7890,158.101.152.7,JP,2837,0,,,speed_failed,curl: (28) Operation timed out after 30002 milliseconds with 130543 out of 1048576 bytes received,1796396082
+socks5://160.251.176.185:1080,2400:8500:2002:3165:160:251:176:185,JP,4822,1048576,7573.08,1.108,ok,,1796396052

@@ -1,4 +1,4 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://139.59.1.14:1080,2400:6180:100:d0::40c:2001,IN,1507,1048576,2759.97,3.039,ok,,1796390781
-socks5://82.180.146.251:10800,82.180.146.251,IN,3614,1048576,8305.60,1.010,ok,,1796390756
+socks5://103.163.244.106:1080,103.163.244.106,IN,3002,1048576,4561.38,1.839,ok,,1796396433
+socks5://163.53.204.178:9813,163.53.204.178,IN,6676,1048576,7031.78,1.193,ok,,1796396480
