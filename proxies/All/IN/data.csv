@@ -1,4 +1,5 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.253.208.14:1080,103.253.208.250,IN,2927,1048576,9209.59,0.911,ok,,1796346628
-socks5://163.53.204.178:9813,163.53.204.178,IN,6501,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1796346567
+socks5://163.53.204.178:9813,163.53.204.178,IN,1877,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796390480
+socks5://178.92.72.205:1080,178.92.72.205,IN,1771,1048576,2669.85,3.142,ok,,1796390455
+socks5://80.225.224.2:10808,80.225.224.2,IN,1718,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1796390475

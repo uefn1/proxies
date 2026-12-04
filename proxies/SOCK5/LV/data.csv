@@ -1,3 +1,3 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://195.13.182.211:8080,195.13.182.211,LV,2371,1048576,2910.54,2.882,ok,,1796346859
+socks5://195.13.182.211:8080,195.13.182.211,LV,2140,1048576,3943.91,2.127,ok,,1796390766
