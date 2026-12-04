@@ -1,5 +1,6 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://158.101.152.7:7890,158.101.152.7,JP,2675,1048576,4618.36,1.816,ok,,1796258580
-socks5://101.36.104.239:10808,101.36.104.239,JP,3607,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 54694 out of 1048576 bytes received,1796258562
-socks5://43.163.219.10:20000,43.163.219.10,JP,767,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (5),1796258661
+socks4://158.101.152.7:7890,158.101.152.7,JP,3323,0,,,speed_failed,curl: (35) Recv failure: Connection reset by peer,1796346493
+socks5://140.238.43.53:54322,140.238.43.53,JP,4684,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796346559
+socks5://158.101.152.7:7890,158.101.152.7,JP,5011,0,,,speed_failed,curl: (35) Recv failure: Connection reset by peer,1796346505
+socks5://43.163.219.10:20000,43.163.219.10,JP,620,1048576,1141.63,7.348,ok,,1796346575
