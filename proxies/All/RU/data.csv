@@ -1,21 +1,30 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://109.201.65.165:1080,109.201.65.165,RU,1301,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1796396104
-socks5://134.19.149.8:1080,134.19.149.8,RU,6184,1048576,5580.21,1.503,ok,,1796396123
-socks5://176.215.179.44:1080,176.215.179.44,RU,7520,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396148
-socks5://178.234.14.86:1080,178.234.14.86,RU,7045,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796396254
-socks5://185.17.134.5:1080,185.17.134.5,RU,1689,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796396122
-socks5://185.9.73.44:1080,185.9.73.44,RU,3146,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396149
-socks5://62.148.143.229:1080,62.148.143.229,RU,3206,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396148
-socks5://78.110.158.176:1080,78.110.158.176,RU,4362,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396125
-socks5://83.221.222.194:1080,83.221.222.194,RU,2409,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396089
-socks5://83.237.214.70:1080,83.237.214.70,RU,5291,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396080
-socks5://87.117.2.201:1080,87.117.2.201,RU,1443,1048576,2315.50,3.623,ok,,1796396144
-socks5://91.122.216.160:10888,91.122.216.160,RU,6154,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796396107
-socks5://91.151.195.138:1080,91.151.195.138,RU,6369,1048576,5950.60,1.410,ok,,1796396083
-socks5://92.43.166.54:1080,92.43.166.54,RU,3199,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796396085
-socks5://94.141.178.82:1088,94.141.178.82,RU,4099,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396108
-socks5://94.19.13.170:1080,94.19.13.170,RU,8102,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396139
-socks5://94.232.62.170:1080,94.232.62.170,RU,8223,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396181
-socks5://95.31.186.105:1080,95.31.186.105,RU,5146,1048576,4842.92,1.732,ok,,1796396110
-socks5://95.64.184.238:1080,95.64.184.238,RU,8499,1048576,5561.94,1.508,ok,,1796396086
+socks5://109.194.174.104:1080,109.194.174.104,RU,4553,0,,,speed_failed,curl: (28) Connection timed out after 8000 milliseconds,1796432461
+socks5://176.193.91.171:1080,176.193.91.171,RU,5369,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432454
+socks5://178.176.118.74:1080,178.176.118.74,RU,4575,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432507
+socks5://185.17.134.5:1080,185.17.134.5,RU,1534,0,,,speed_failed,curl: (28) Operation timed out after 30002 milliseconds with 23784 out of 1048576 bytes received,1796432500
+socks5://188.113.182.218:1080,188.113.182.218,RU,2306,0,,,speed_failed,curl: (28) Operation timed out after 30002 milliseconds with 1032192 out of 1048576 bytes received,1796432427
+socks5://188.233.187.89:1080,188.233.187.89,RU,6597,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432500
+socks5://213.79.5.192:1080,213.79.5.192,RU,2304,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432460
+socks5://217.113.119.222:1080,217.113.119.222,RU,4468,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432530
+socks5://37.110.55.67:1080,37.110.55.67,RU,2235,1048576,3231.55,2.596,ok,,1796432551
+socks5://37.128.252.5:1080,37.128.252.5,RU,4406,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 646372 out of 1048576 bytes received,1796432531
+socks5://81.211.26.237:1080,81.211.26.237,RU,2413,1048576,4706.97,1.782,ok,,1796432497
+socks5://82.196.69.34:1080,82.140.98.118,RU,5213,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432535
+socks5://83.237.11.138:1080,83.237.11.138,RU,5310,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432480
+socks5://83.237.213.34:1080,83.237.213.34,RU,1275,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432475
+socks5://83.237.92.106:1080,83.237.92.106,RU,4425,1048576,6727.53,1.247,ok,,1796432533
+socks5://84.253.122.42:1080,84.253.122.42,RU,4372,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432501
+socks5://85.172.81.216:1080,85.172.81.216,RU,5805,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432567
+socks5://87.117.2.201:1080,87.117.2.201,RU,5569,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432523
+socks5://89.109.241.153:1080,89.109.241.153,RU,6340,1048576,6443.05,1.302,ok,,1796432543
+socks5://90.150.21.88:1080,90.150.21.88,RU,6847,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432508
+socks5://90.154.61.187:1080,90.154.61.187,RU,3469,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432491
+socks5://91.234.183.79:1080,91.234.183.79,RU,5595,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432516
+socks5://93.153.222.83:1080,93.153.222.83,RU,5230,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432475
+socks5://94.103.90.107:1080,94.103.90.107,RU,6587,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432468
+socks5://94.19.13.170:1080,94.19.13.170,RU,5161,1048576,4021.32,2.086,ok,,1796432517
+socks5://95.131.10.134:1080,95.131.10.134,RU,1841,1048576,5240.21,1.601,ok,,1796432488
+socks5://95.64.183.46:1080,95.64.183.46,RU,4426,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432456
+socks5://95.64.184.238:1080,95.64.184.238,RU,2775,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432465

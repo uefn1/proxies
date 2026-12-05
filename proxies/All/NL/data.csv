@@ -1,8 +1,12 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://37.18.73.60:5566,192.42.116.14,NL,1854,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796396067
-socks5://158.101.8.92:1080,192.42.116.59,NL,6696,0,,,speed_failed,"curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0",1796396077
-socks5://209.250.236.82:10801,188.215.81.136,NL,7872,0,,,speed_failed,curl: (28) Connection timed out after 8000 milliseconds,1796396052
-socks5://37.9.4.101:1088,167.71.6.59,NL,1149,1048576,1725.71,4.861,ok,,1796396133
-socks5://5.255.113.177:1080,5.255.113.177,NL,637,1048576,988.15,8.489,ok,,1796396075
-socks5://5.255.117.250:1080,5.255.117.250,NL,1677,1048576,2995.99,2.800,ok,,1796396051
+socks5://109.107.166.207:30385,109.107.166.207,NL,3935,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432483
+socks5://111.119.162.248:10949,193.29.139.184,NL,4458,1048576,13035.95,0.643,ok,,1796432510
+socks5://116.202.32.250:1081,185.13.225.56,NL,1281,0,,,speed_failed,"curl: (97) Failed to receive SOCKS response, proxy closed connection",1796432479
+socks5://138.124.74.22:1080,138.124.74.107,NL,6528,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432520
+socks5://138.124.74.88:1080,138.124.74.107,NL,7991,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796432481
+socks5://209.250.236.82:10801,188.215.81.136,NL,3622,0,,,speed_failed,curl: (28) Operation timed out after 30001 milliseconds with 393216 out of 1048576 bytes received,1796432428
+socks5://37.18.73.60:5566,192.42.116.145,NL,1566,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796432472
+socks5://37.9.4.101:1088,167.71.6.59,NL,1512,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (4),1796432511
+socks5://57.128.249.250:9052,217.217.243.172,NL,2141,1048576,2773.11,3.025,ok,,1796432494
+socks5://95.31.115.101:9150,192.42.116.111,NL,3923,1048576,6178.01,1.358,ok,,1796432566

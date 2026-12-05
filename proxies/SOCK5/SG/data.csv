@@ -1,5 +1,4 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.248.228.166:5555,103.248.228.166,SG,1347,1048576,2665.43,3.147,ok,,1796396500
-socks5://128.199.202.122:1080,2400:6180:0:d0::e5:1,SG,1325,1048576,2494.20,3.363,ok,,1796396444
-socks5://95.216.8.124:1085,64.139.0.33,SG,3316,0,,,speed_failed,"curl: (97) Failed to receive SOCKS response, proxy closed connection",1796396425
+socks5://103.248.228.166:5555,103.248.228.166,SG,1034,1048576,1961.35,4.277,ok,,1796432879
+socks5://128.199.202.122:1080,2400:6180:0:d0::e5:1,SG,1055,1048576,1890.67,4.437,ok,,1796432824
