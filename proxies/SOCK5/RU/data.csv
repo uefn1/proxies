@@ -1,17 +1,20 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://134.19.149.8:1080,134.19.149.8,RU,1198,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485636
-socks5://145.255.239.78:1080,145.255.239.78,RU,1161,0,,,speed_failed,curl: (28) Connection timed out after 8000 milliseconds,1796485625
-socks5://176.215.246.216:1080,176.215.246.216,RU,1857,1048576,9754.86,0.860,ok,,1796485642
-socks5://185.9.73.44:1080,185.9.73.44,RU,1269,1048576,7221.44,1.162,ok,,1796485661
-socks5://213.79.5.192:1080,213.79.5.192,RU,6113,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485600
-socks5://5.141.29.96:1080,5.141.29.96,RU,6597,0,,,speed_failed,curl: (28) Operation timed out after 30003 milliseconds with 1039595 out of 1048576 bytes received,1796485652
-socks5://62.148.143.229:1080,62.148.143.229,RU,5831,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485661
-socks5://81.3.182.222:5555,81.3.182.222,RU,4270,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485643
-socks5://83.221.222.194:1080,83.221.222.194,RU,1490,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485605
-socks5://83.237.213.34:1080,83.237.213.34,RU,2251,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485610
-socks5://83.237.214.70:1080,83.237.214.70,RU,7238,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485598
-socks5://85.30.230.146:1080,85.30.230.146,RU,2244,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485665
-socks5://91.122.216.160:10888,91.122.216.160,RU,4176,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485621
-socks5://95.64.183.46:1080,95.64.183.46,RU,3586,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 696311 out of 1048576 bytes received,1796485597
-socks5://95.80.120.246:1080,95.80.120.246,RU,7660,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796485647
+socks5://109.194.174.104:1080,109.194.174.104,RU,3449,1048576,3794.66,2.211,ok,,1796516091
+socks5://145.255.12.232:1080,145.255.12.232,RU,3602,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516171
+socks5://145.255.239.78:1080,145.255.239.78,RU,6618,0,,,speed_failed,curl: (28) Operation timed out after 30001 milliseconds with 1024000 out of 1048576 bytes received,1796516115
+socks5://176.119.168.162:1080,176.119.168.162,RU,2708,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516127
+socks5://180.93.102.159:40001,178.213.205.220,RU,7428,1048576,14028.09,0.598,ok,,1796516106
+socks5://185.17.134.5:1080,185.17.134.5,RU,2403,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516125
+socks5://188.235.21.247:2080,188.235.21.247,RU,5693,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796516153
+socks5://37.194.229.37:1080,37.194.229.37,RU,8037,1048576,25602.21,0.328,ok,,1796516123
+socks5://81.211.116.10:1080,81.211.116.10,RU,5592,0,,,speed_failed,curl: (28) Operation timed out after 30002 milliseconds with 22465 out of 1048576 bytes received,1796516126
+socks5://84.42.102.18:1080,84.42.102.18,RU,5618,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516089
+socks5://87.117.2.201:1080,87.117.2.201,RU,1773,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516147
+socks5://89.208.34.183:1080,89.208.34.183,RU,4980,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516148
+socks5://91.151.195.138:1080,91.151.195.138,RU,3181,1048576,6928.50,1.211,ok,,1796516090
+socks5://94.141.178.82:1088,94.141.178.82,RU,3718,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516112
+socks5://94.41.126.107:1080,94.41.126.107,RU,3030,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516134
+socks5://95.104.243.66:1080,95.104.243.66,RU,3870,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516099
+socks5://95.131.10.134:1080,95.131.10.134,RU,6980,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796516113
+socks5://95.80.120.246:1080,95.80.120.246,RU,6141,1048576,5325.72,1.575,ok,,1796516139

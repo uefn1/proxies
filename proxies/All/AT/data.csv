@@ -1,4 +1,0 @@
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://49.13.150.79:9050,109.70.100.12,AT,7289,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 351469 out of 1048576 bytes received,1796485255
-socks5://49.13.150.79:9050,109.70.100.12,AT,7416,0,,,speed_failed,curl: (28) Operation timed out after 30001 milliseconds with 285933 out of 1048576 bytes received,1796485255
