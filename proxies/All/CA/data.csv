@@ -1,3 +1,6 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://159.203.61.169:1080,2604:a880:cad:d0::245:5001,CA,2461,1048576,3340.71,2.511,ok,,1796589319
+socks5://104.223.85.184:1080,104.223.85.170,CA,8158,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796631540
+socks5://149.248.18.106:1081,2a02:6ea0:5100:1::d001,CA,7990,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796631464
+socks5://162.254.178.133:1080,162.254.178.133,CA,1580,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796631504
+socks5://70.38.101.182:40000,104.28.246.50,CA,259,1048576,427.45,19.625,ok,,1796631515

@@ -1,8 +1,9 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://213.176.74.119:1080,2a09:bac5:4e23:2464::3a0:4c,NL,1866,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796589674
-socks5://5.255.103.55:1080,5.255.103.55,NL,3008,1048576,14342.39,0.585,ok,,1796589645
-socks5://5.255.113.177:1080,5.255.113.177,NL,673,1048576,4074.59,2.059,ok,,1796589644
-socks5://5.255.117.250:1080,5.255.117.250,NL,670,1048576,993.07,8.447,ok,,1796589636
-socks5://5.255.97.22:1080,5.255.97.22,NL,1653,1048576,9361.28,0.896,ok,,1796589644
-socks5://95.31.115.101:9150,192.42.116.97,NL,1664,1048576,2682.52,3.127,ok,,1796589747
+socks5://37.18.73.60:5566,192.42.116.48,NL,1449,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796631852
+socks5://37.49.224.167:1080,37.49.224.19,NL,822,1048576,4272.23,1.964,ok,,1796631875
+socks5://37.9.4.101:1088,167.71.6.59,NL,1216,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (4),1796631891
+socks5://43.153.84.220:9050,192.42.116.94,NL,12769,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796631898
+socks5://5.255.103.55:1080,5.255.103.55,NL,1260,1048576,8672.64,0.967,ok,,1796631844
+socks5://5.255.117.127:1080,5.255.117.127,NL,753,0,,,speed_failed,curl: (28) Operation timed out after 30002 milliseconds with 1000000 out of 1048576 bytes received,1796631834
+socks5://5.255.97.22:1080,5.255.97.22,NL,1448,1048576,6101.67,1.375,ok,,1796631843
