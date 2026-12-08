@@ -1,8 +1,11 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.103.146.149:7080,103.103.146.161,ID,5550,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796695416
-socks5://103.39.49.101:1082,103.39.49.101,ID,2456,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796695358
-socks5://103.66.62.187:1080,103.66.62.187,ID,2886,1048576,5887.56,1.425,ok,,1796695358
-socks5://36.93.226.203:1080,36.93.226.203,ID,3326,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796695454
-socks5://43.252.238.252:69,103.18.77.156,ID,3419,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796695447
-socks5://9.154.253.201:1080,9.154.253.201,ID,4710,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796695433
+socks5://103.112.139.98:1080,103.112.139.98,ID,3945,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796754721
+socks5://103.142.255.32:1080,103.142.255.80,ID,5659,1048576,8072.76,1.039,ok,,1796754752
+socks5://103.174.122.197:8199,103.174.122.206,ID,2809,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1796754660
+socks5://103.191.218.91:8199,103.191.218.91,ID,1451,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796754758
+socks5://103.76.149.140:1080,103.76.149.140,ID,7573,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796754721
+socks5://103.82.246.255:1080,103.82.246.223,ID,4445,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796754711
+socks5://199.180.129.49:1080,199.180.129.49,ID,1738,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796754773
+socks5://223.25.109.163:8199,223.25.109.163,ID,3735,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796754732
+socks5://45.198.11.115:1082,45.198.11.115,ID,1422,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796754738
