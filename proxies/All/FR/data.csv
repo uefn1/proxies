@@ -1,3 +1,0 @@
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://5.78.181.0:9052,45.128.116.4,FR,2963,1048576,12289.79,0.683,ok,,1796631519

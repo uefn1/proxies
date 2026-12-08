@@ -1,8 +1,8 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://139.162.78.109:1080,2400:8902::f03c:91ff:fe81:4cc2,JP,795,1048576,1504.16,5.577,ok,,1796631497
-socks5://152.70.104.79:1080,152.70.104.79,JP,6132,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1796631491
-socks5://160.251.176.185:1080,2400:8500:2002:3165:160:251:176:185,JP,6883,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 875727 out of 1048576 bytes received,1796631466
-socks5://172.105.192.212:9080,172.105.192.212,JP,825,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (1),1796631549
-socks5://175.27.252.26:1080,2a10:480:200::301a,JP,10942,0,,,speed_failed,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading,1796631523
-socks5://85.92.156.165:1080,85.92.155.187,JP,7795,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796631559
+socks4://158.101.152.7:7890,158.101.152.7,JP,1567,0,,,speed_failed,curl: (28) Operation timed out after 30001 milliseconds with 48432 out of 1048576 bytes received,1796695382
+socks5://132.145.125.61:1080,132.145.125.61,JP,825,1048576,1548.22,5.418,ok,,1796695418
+socks5://152.69.202.88:1080,2a09:bac5:42f3:174b::252:9d,JP,5841,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796695411
+socks5://158.101.152.7:7890,158.101.152.7,JP,2409,0,,,speed_failed,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading,1796695393
+socks5://160.251.176.185:1080,2400:8500:2002:3165:160:251:176:185,JP,7805,1048576,13163.27,0.637,ok,,1796695359
+socks5://175.27.252.26:1080,2a10:480:200::301a,JP,3394,0,,,speed_failed,curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received,1796695423
