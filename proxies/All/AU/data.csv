@@ -1,3 +1,0 @@
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://159.196.163.64:80,220.158.199.247,AU,1010,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1796872042
