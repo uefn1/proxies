@@ -1,4 +1,4 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://161.35.70.249:1080,2a03:b0c0:3:f0::94:1000,DE,1025,1048576,1760.47,4.765,ok,,1796943048
-socks5://91.107.179.68:10809,104.28.207.215,DE,2488,1048576,27516.47,0.305,ok,,1796942996
+socks5://176.115.192.185:1080,31.76.64.124,DE,1815,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1797001920
+socks5://46.232.249.209:40001,104.28.193.116,DE,3241,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (4),1797001895

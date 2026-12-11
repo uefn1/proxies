@@ -1,10 +1,9 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.158.97.243:1080,103.158.97.243,ID,1174,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1796943045
-socks5://103.174.122.197:8199,103.174.122.206,ID,5345,1048576,11435.91,0.734,ok,,1796942967
-socks5://103.189.63.149:53053,103.189.63.149,ID,2323,0,,,speed_failed,"curl: (97) Failed to receive SOCKS response, proxy closed connection",1796942967
-socks5://103.76.149.140:1080,103.76.149.140,ID,3258,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796943026
-socks5://192.232.48.27:1080,192.232.48.27,ID,6349,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796943046
-socks5://223.25.109.146:8199,223.25.109.146,ID,4539,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796943036
-socks5://223.25.109.163:8199,223.25.109.163,ID,6651,1048576,5962.96,1.407,ok,,1796943038
-socks5://43.252.237.169:1080,103.18.78.158,ID,4295,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1796943017
+socks5://103.134.220.114:1080,103.134.220.78,ID,2726,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797001913
+socks5://103.18.78.156:1080,43.252.237.169,ID,1262,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797001926
+socks5://103.39.49.101:1082,103.39.49.101,ID,4389,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797001856
+socks5://223.25.109.74:8199,223.25.109.74,ID,6771,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1797001946
+socks5://36.92.193.99:1080,36.92.193.99,ID,6479,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797001909
+socks5://43.252.237.169:1080,43.252.237.169,ID,2522,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797001906
+socks5://9.154.253.201:1080,9.154.253.201,ID,3509,1048576,4130.84,2.031,ok,,1797001928
