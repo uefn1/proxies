@@ -1,3 +1,4 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://149.248.18.106:1081,2606:9580:103:f::d001,CA,2033,1048576,2736.31,3.066,ok,,1797002227
+socks5://149.248.18.106:1081,2606:9580:103:f::d001,CA,2569,1048576,10140.06,0.827,ok,,1797068667
+socks5://159.203.61.169:1080,2604:a880:cad:d0::245:5001,CA,246,1048576,389.27,21.549,ok,,1797068696
