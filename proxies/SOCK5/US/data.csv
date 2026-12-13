@@ -1,9 +1,15 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://104.222.242.132:20167,69.87.200.101,US,5587,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797068672
-socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,392,1048576,762.35,11.004,ok,,1797068693
-socks5://206.246.26.65:1080,69.27.128.209,US,3604,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797068699
-socks5://209.97.150.167:1080,2604:a880:800:c1::17c:9001,US,148,1048576,115.27,72.775,ok,,1797068676
-socks5://24.240.201.212:1080,24.240.201.212,US,7604,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797068723
-socks5://47.85.9.228:10800,47.85.9.228,US,7448,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1797068739
-socks5://71.78.199.161:1080,24.227.249.254,US,3530,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797068740
+socks5://107.174.30.92:1080,107.174.30.92,US,6610,1048576,12238.48,0.685,ok,,1797136609
+socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,151,1048576,226.80,36.987,ok,,1797136637
+socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,406,1048576,657.13,12.765,ok,,1797136623
+socks5://204.8.189.118:1080,204.8.189.118,US,7806,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797136610
+socks5://206.246.26.65:1080,69.27.128.209,US,7526,1048576,8114.13,1.034,ok,,1797136643
+socks5://43.153.84.220:9050,23.129.64.192,US,7338,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797136675
+socks5://68.104.184.104:1080,68.104.184.104,US,7383,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797136610
+socks5://72.195.34.41:4145,72.195.34.41,US,3146,0,,,speed_failed,"curl: (60) SSL certificate OpenSSL verify result: self-signed certificate in certificate chain (19)
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.",1797136643
