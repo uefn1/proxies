@@ -1,15 +1,19 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://107.174.30.92:1080,107.174.30.92,US,6610,1048576,12238.48,0.685,ok,,1797136609
-socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,151,1048576,226.80,36.987,ok,,1797136637
-socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,406,1048576,657.13,12.765,ok,,1797136623
-socks5://204.8.189.118:1080,204.8.189.118,US,7806,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797136610
-socks5://206.246.26.65:1080,69.27.128.209,US,7526,1048576,8114.13,1.034,ok,,1797136643
-socks5://43.153.84.220:9050,23.129.64.192,US,7338,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797136675
-socks5://68.104.184.104:1080,68.104.184.104,US,7383,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797136610
-socks5://72.195.34.41:4145,72.195.34.41,US,3146,0,,,speed_failed,"curl: (60) SSL certificate OpenSSL verify result: self-signed certificate in certificate chain (19)
+socks5://104.222.245.104:20000,104.221.130.90,US,6763,1048576,2456.66,3.415,ok,,1797198472
+socks5://107.174.30.93:1080,107.174.30.93,US,5477,1048576,1516.69,5.531,ok,,1797198471
+socks5://107.174.30.94:1080,107.174.30.94,US,6618,1048576,2029.09,4.134,ok,,1797198471
+socks5://16.5.163.105:10802,16.5.163.105,US,4786,1048576,5926.86,1.415,ok,,1797198568
+socks5://192.254.65.12:1080,192.254.65.12,US,1207,0,,,speed_failed,curl: (28) Operation timed out after 30001 milliseconds with 186049 out of 1048576 bytes received,1797198533
+socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,328,1048576,18578.19,0.452,ok,,1797198481
+socks5://43.108.46.245:9050,23.129.64.183,US,5591,1048576,6375.21,1.316,ok,,1797198530
+socks5://43.242.227.10:9052,204.8.96.107,US,12583,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797198538
+socks5://45.61.188.134:44499,2605:6404:18a:583a:77b4:b71e:74fe:daa4,US,469,1048576,815.94,10.281,ok,,1797198470
+socks5://68.1.210.163:4145,68.1.210.163,US,3473,0,,,speed_failed,"curl: (60) SSL certificate OpenSSL verify result: self-signed certificate in certificate chain (19)
 More details here: https://curl.se/docs/sslcerts.html
 
 curl failed to verify the legitimacy of the server and therefore could not
 establish a secure connection to it. To learn more about this situation and
-how to fix it, please visit the webpage mentioned above.",1797136643
+how to fix it, please visit the webpage mentioned above.",1797198526
+socks5://68.104.184.104:1080,68.104.184.104,US,2368,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797198471
+socks5://72.131.213.139:1080,72.131.213.139,US,2384,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797198506
