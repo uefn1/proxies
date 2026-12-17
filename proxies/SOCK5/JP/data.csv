@@ -1,4 +1,5 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://101.36.104.239:10808,101.36.104.239,JP,850,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 63152 out of 1048576 bytes received,1797487279
-socks5://101.36.104.46:10808,101.36.104.46,JP,1181,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 482541 out of 1048576 bytes received,1797487279
+socks5://101.36.104.239:10808,101.36.104.239,JP,1917,0,,,speed_failed,curl: (28) Operation timed out after 30002 milliseconds with 221460 out of 1048576 bytes received,1797513340
+socks5://139.162.78.109:1080,2400:8902::f03c:91ff:fe81:4cc2,JP,746,1048576,1417.62,5.917,ok,,1797513356
+socks5://43.133.21.24:3001,43.133.21.24,JP,888,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (9),1797513417

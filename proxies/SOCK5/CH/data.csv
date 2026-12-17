@@ -1,3 +1,3 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://194.182.163.117:1080,194.182.163.117,CH,777,0,,,speed_failed,curl: (7) Failed to connect to speed.cloudflare.com port 443 via 194.182.163.117 after 110 ms: Could not connect to server,1797487500
+socks5://91.92.155.207:1080,91.92.155.207,CH,3066,1048576,5365.61,1.563,ok,,1797513373
