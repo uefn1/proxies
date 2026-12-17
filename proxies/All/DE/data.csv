@@ -1,6 +1,6 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://161.35.70.249:1080,2a03:b0c0:3:f0::94:1000,DE,909,1048576,1513.30,5.543,ok,,1797513052
-socks5://45.90.13.176:1080,164.92.166.100,DE,7975,1048576,5974.32,1.404,ok,,1797513031
-socks5://46.232.249.209:40001,104.28.225.122,DE,3214,1048576,3854.43,2.176,ok,,1797513009
-socks5://46.62.246.93:9050,37.114.50.27,DE,1859,1048576,2972.13,2.822,ok,,1797513086
+socks5://161.35.70.249:1080,2a03:b0c0:3:f0::94:1000,DE,1372,1048576,2301.09,3.645,ok,,1797545411
+socks5://179.253.66.78:1080,179.253.66.78,DE,5547,1048576,7957.42,1.054,ok,,1797545417
+socks5://46.232.249.209:40001,104.28.193.120,DE,5911,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (4),1797545368
+socks5://91.107.179.68:10809,104.28.207.218,DE,1227,1048576,2252.33,3.724,ok,,1797545358
