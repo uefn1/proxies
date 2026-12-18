@@ -1,4 +1,0 @@
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://57.128.249.250:9052,45.128.116.4,FR,1081,1048576,1599.81,5.244,ok,,1797571649
-socks5://45.90.163.5:8080,45.90.163.5,FR,2842,0,,,speed_failed,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading,1797571675

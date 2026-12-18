@@ -1,4 +1,3 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://128.199.202.122:1080,2400:6180:0:d0::e5:1,SG,1249,1048576,2473.46,3.391,ok,,1797572035
-socks5://138.199.25.13:3904,138.199.25.13,SG,1288,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (4),1797572062
+socks5://128.199.202.122:1080,2400:6180:0:d0::e5:1,SG,1193,1048576,2425.75,3.458,ok,,1797598594
