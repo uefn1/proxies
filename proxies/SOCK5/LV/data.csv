@@ -1,5 +1,3 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://195.13.182.210:443,195.13.182.210,LV,6052,0,,,speed_failed,curl: (7) Failed to connect to speed.cloudflare.com port 443 via 195.13.182.210 after 167 ms: Could not connect to server,1797631720
-socks5://195.13.182.211:8080,195.13.182.211,LV,4247,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (4),1797631640
-socks5://195.13.182.212:443,195.13.182.212,LV,8259,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797631652
+socks5://195.13.182.212:8080,195.13.182.212,LV,8305,1048576,9435.48,0.889,ok,,1797657798
