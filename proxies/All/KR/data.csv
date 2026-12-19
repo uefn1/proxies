@@ -1,8 +1,4 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://152.70.237.238:3128,2a09:bac1:3f20::20b:f4,KR,1804,1048576,5933.54,1.414,ok,,1797682416
-socks5://121.169.46.116:1090,121.169.46.116,KR,1931,1048576,7740.98,1.084,ok,,1797682404
-socks5://152.70.237.238:3128,2a09:bac1:3f20::20b:f4,KR,2130,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797682454
-socks5://183.106.215.208:1080,59.24.42.101,KR,2917,1048576,2825.11,2.969,ok,,1797682380
-socks5://43.108.34.208:1080,43.108.34.208,KR,7479,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797682424
-socks5://43.155.215.149:20000,43.155.215.149,KR,992,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1797682470
+socks5://152.70.237.238:3128,2a09:bac5:4737:365a::56a:25,KR,2314,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797700238
+socks5://43.155.215.149:20000,43.155.215.149,KR,7800,0,,,speed_failed,curl: (7) Failed to connect to speed.cloudflare.com port 443 via 43.155.215.149 after 126 ms: Could not connect to server,1797700255

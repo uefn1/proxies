@@ -1,25 +1,23 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://104.222.242.132:20000,104.221.130.90,US,3390,0,,,speed_failed,curl: (28) Connection timed out after 8003 milliseconds,1797682749
-socks5://104.222.242.132:20167,69.87.200.101,US,6415,1048576,3627.73,2.312,ok,,1797682750
-socks5://104.222.245.104:20000,104.221.130.90,US,4363,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797682749
-socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,257,1048576,447.04,18.765,ok,,1797682774
-socks5://142.190.95.154:1080,142.190.95.154,US,412,1048576,1540.56,5.445,ok,,1797682796
-socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,286,1048576,427.51,19.622,ok,,1797682758
-socks5://199.168.131.234:1080,199.168.131.234,US,1202,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797682760
-socks5://204.8.189.118:1080,204.8.189.118,US,7540,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797682748
-socks5://31.44.5.192:1081,31.44.5.192,US,396,1048576,672.85,12.467,ok,,1797682775
-socks5://34.124.190.108:8080,23.129.64.134,US,2872,1048576,15269.63,0.549,ok,,1797682902
-socks5://38.172.125.42:1080,38.172.125.42,US,4414,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797682748
-socks5://45.61.188.134:44499,2605:6404:18a:28b9:c779:fb07:f752:1af5,US,482,1048576,1623.63,5.167,ok,,1797682748
-socks5://47.252.47.39:1080,47.252.47.39,US,243,1048576,324.88,25.821,ok,,1797682794
-socks5://47.85.9.228:10800,47.85.9.228,US,251,1048576,324.09,25.884,ok,,1797682819
-socks5://66.231.128.103:1080,66.231.128.103,US,399,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797682789
-socks5://66.94.112.133:1088,66.94.112.133,US,5326,1048576,5002.66,1.677,ok,,1797682788
-socks5://72.214.108.67:4145,72.214.108.67,US,2806,0,,,speed_failed,"curl: (60) SSL certificate OpenSSL verify result: self-signed certificate in certificate chain (19)
+socks5://104.222.242.132:20167,69.87.200.101,US,8228,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (5),1797700536
+socks5://138.2.216.186:1080,138.2.216.186,US,3715,1048576,3610.87,2.323,ok,,1797700543
+socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,66,1048576,91.99,91.193,ok,,1797700561
+socks5://204.8.189.118:1080,204.8.189.118,US,5608,1048576,8021.98,1.046,ok,,1797700534
+socks5://209.97.150.167:1080,2604:a880:800:c1::17c:9001,US,497,1048576,787.23,10.656,ok,,1797700544
+socks5://47.85.9.228:10800,47.85.9.228,US,500,1048576,748.29,11.210,ok,,1797700607
+socks5://64.62.182.172:1080,64.62.182.170,US,2206,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797700534
+socks5://71.44.207.66:1080,71.44.207.66,US,318,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797700534
+socks5://72.195.114.169:4145,72.195.114.169,US,8538,0,,,speed_failed,"curl: (60) SSL certificate OpenSSL verify result: self-signed certificate in certificate chain (19)
 More details here: https://curl.se/docs/sslcerts.html
 
 curl failed to verify the legitimacy of the server and therefore could not
 establish a secure connection to it. To learn more about this situation and
-how to fix it, please visit the webpage mentioned above.",1797682797
-socks5://74.205.206.13:1080,74.205.206.13,US,3090,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797682775
+how to fix it, please visit the webpage mentioned above.",1797700543
+socks5://8.40.19.147:1080,8.40.19.147,US,5547,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797700552
+socks5://98.175.31.195:4145,98.175.31.195,US,7839,0,,,speed_failed,"curl: (60) SSL certificate OpenSSL verify result: self-signed certificate in certificate chain (19)
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.",1797700550
