@@ -1,4 +1,4 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://194.87.79.243:2333,194.87.79.243,NL,4100,0,,,speed_failed,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading,1797769700
-socks5://5.255.97.22:1080,5.255.97.22,NL,3829,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (6),1797769651
+socks5://185.213.91.24:9100,192.42.116.13,NL,9728,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1797803145
+socks5://5.78.181.0:9052,45.138.15.150,NL,9389,0,,,speed_failed,curl: (28) Operation timed out after 30002 milliseconds with 462519 out of 1048576 bytes received,1797803138

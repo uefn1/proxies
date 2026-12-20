@@ -1,3 +1,3 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://194.182.178.90:1080,194.182.178.90,BG,827,0,,,speed_failed,curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading,1797769689
+socks5://194.182.178.90:1080,194.182.178.90,BG,1354,1048576,2032.15,4.128,ok,,1797803154

@@ -1,4 +1,5 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://110.235.240.223:1080,110.235.240.223,KH,3750,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1797769678
-socks5://124.248.177.44:1080,124.248.177.44,KH,2691,1048576,5187.81,1.617,ok,,1797769662
+socks5://203.189.135.105:1080,203.189.135.105,KH,1245,1048576,6813.10,1.231,ok,,1797803150
+socks5://203.189.152.79:1080,203.189.152.79,KH,1191,1048576,10534.06,0.796,ok,,1797803134
+socks5://203.189.155.68:1080,203.189.155.68,KH,2229,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1797803153
