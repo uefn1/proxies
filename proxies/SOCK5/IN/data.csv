@@ -1,6 +1,5 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.163.244.106:1080,103.163.244.106,IN,1998,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797867247
-socks5://103.176.187.228:9090,103.176.187.228,IN,5903,1048576,4300.59,1.951,ok,,1797867247
-socks5://139.59.1.14:1080,2400:6180:100:d0::40c:2001,IN,1515,1048576,2285.76,3.670,ok,,1797867255
-socks5://163.53.204.178:9813,163.53.204.178,IN,5124,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797867295
+socks5://103.176.187.228:9090,103.176.187.228,IN,5455,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797900323
+socks5://139.59.1.14:1080,2400:6180:100:d0::40c:2001,IN,1328,1048576,2225.26,3.770,ok,,1797900331
+socks5://80.225.224.2:10808,80.225.224.2,IN,3334,0,,,speed_failed,"curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0",1797900364
