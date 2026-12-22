@@ -1,7 +1,12 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.131.104.125:10800,103.131.104.125,ID,5184,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797948801
-socks5://160.22.200.70:69,160.22.200.70,ID,1478,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797948784
-socks5://192.232.48.27:1080,192.232.48.69,ID,5816,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1797948771
-socks5://45.198.20.28:1080,45.198.20.28,ID,2966,0,,,speed_failed,curl: (28) Connection timed out after 8000 milliseconds,1797948730
-socks5://9.154.253.201:1080,9.154.253.201,ID,5636,1048576,5540.16,1.514,ok,,1797948764
+socks5://103.103.146.149:7080,103.103.146.161,ID,2282,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1797981397
+socks5://103.112.139.98:1080,103.112.139.98,ID,2601,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1797981402
+socks5://103.174.122.197:8199,103.174.122.206,ID,6421,1048576,8155.56,1.029,ok,,1797981369
+socks5://103.18.78.156:1080,103.213.131.231,ID,1757,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797981410
+socks5://103.180.123.111:1080,103.180.123.111,ID,5259,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797981390
+socks5://103.191.196.71:8199,103.191.196.74,ID,3533,1048576,12121.90,0.692,ok,,1797981434
+socks5://103.66.62.187:1080,103.66.62.187,ID,3703,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797981370
+socks5://103.76.149.140:1080,103.76.149.140,ID,9065,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797981402
+socks5://199.180.129.49:1080,199.180.129.49,ID,1505,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1797981451
+socks5://223.25.109.163:8199,223.25.109.163,ID,6636,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1797981412
