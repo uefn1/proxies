@@ -1,3 +1,3 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://91.92.155.207:1080,91.92.155.207,CH,1340,1048576,2372.67,3.536,ok,,1798034004
+socks5://91.92.155.207:1080,91.92.155.207,CH,3837,1048576,6207.34,1.351,ok,,1798066811
