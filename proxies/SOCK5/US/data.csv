@@ -1,10 +1,13 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://138.2.216.186:1080,138.2.216.186,US,4429,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798006203
-socks5://142.190.83.132:1080,142.190.83.132,US,5591,1048576,12116.87,0.692,ok,,1798006237
-socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,151,1048576,124.01,67.645,ok,,1798006205
-socks5://216.51.177.106:1080,216.51.177.106,US,288,1048576,7672.25,1.093,ok,,1798006204
-socks5://45.61.188.134:44499,45.61.188.134,US,332,1048576,10782.94,0.778,ok,,1798006195
-socks5://66.231.128.103:1080,66.231.128.103,US,296,1048576,5259.25,1.595,ok,,1798006236
-socks5://68.104.184.104:1080,68.104.184.104,US,1001,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798006195
-socks5://71.44.207.66:1080,71.44.207.66,US,2764,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798006195
+socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,220,1048576,416.85,20.124,ok,,1798034345
+socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,309,1048576,490.03,17.119,ok,,1798034329
+socks5://201.4.65.79:46266,191.44.71.166,US,7440,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798034343
+socks5://204.8.189.118:1080,204.8.189.118,US,7588,1048576,6036.17,1.390,ok,,1798034319
+socks5://206.246.26.1:1080,69.27.128.209,US,7540,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798034351
+socks5://209.97.150.167:1080,2604:a880:800:c1::17c:9001,US,317,1048576,6438.31,1.303,ok,,1798034328
+socks5://216.51.177.106:1080,216.51.177.106,US,1394,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798034328
+socks5://38.172.125.42:1080,38.172.125.42,US,3411,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798034319
+socks5://47.85.13.198:1080,47.85.13.198,US,4199,1048576,8076.87,1.039,ok,,1798034384
+socks5://72.131.213.139:1080,72.131.213.139,US,2295,1048576,427.00,19.645,ok,,1798034354
+socks5://8.40.19.133:1080,8.40.19.133,US,3550,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798034360
