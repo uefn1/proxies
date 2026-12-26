@@ -1,4 +1,9 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://128.199.37.92:1080,128.199.37.92,NL,5778,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798264954
-socks5://5.255.117.250:1080,5.255.117.250,NL,6665,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 121567 out of 1048576 bytes received,1798264954
+socks5://128.199.37.92:1080,128.199.37.92,NL,1934,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798290842
+socks5://144.31.13.185:3128,144.31.13.185,NL,958,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1798290943
+socks5://217.12.209.4:1080,217.12.209.4,NL,7837,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798290872
+socks5://37.18.73.60:5566,192.42.116.54,NL,1609,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798290859
+socks5://5.255.117.250:1080,5.255.117.250,NL,9583,0,,,speed_failed,curl: (28) Operation timed out after 30000 milliseconds with 187625 out of 1048576 bytes received,1798290842
+socks5://5.255.97.22:1080,5.255.97.22,NL,1803,0,,,speed_failed,"curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0",1798290850
+socks5://86.110.194.159:1080,192.42.116.62,NL,5299,0,,,speed_failed,curl: (28) Connection timed out after 8000 milliseconds,1798290885
