@@ -1,3 +1,3 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://57.128.249.250:9052,45.128.116.4,FR,2255,1048576,3973.08,2.111,ok,,1798350951
+socks5://102.69.146.59:7080,102.69.146.59,NG,7406,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798378080
