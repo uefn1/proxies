@@ -1,5 +1,6 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://121.169.46.116:1090,121.169.46.116,KR,4850,1048576,22049.02,0.380,ok,,1798440070
-socks5://183.106.215.208:1080,59.24.42.101,KR,2629,1048576,7812.16,1.074,ok,,1798440047
-socks5://43.155.215.149:20000,43.155.215.149,KR,774,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798440134
+socks4://152.70.237.238:3128,2a09:bac5:4731:1482::20b:ae,KR,8128,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497079
+socks5://121.169.46.116:1090,121.169.46.116,KR,1183,1048576,8731.24,0.961,ok,,1798497069
+socks5://152.70.237.238:3128,2a09:bac5:4731:1482::20b:ae,KR,1037,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497118
+socks5://183.106.215.208:1080,59.24.42.101,KR,1512,1048576,3182.56,2.636,ok,,1798497044
