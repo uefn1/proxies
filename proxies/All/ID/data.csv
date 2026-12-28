@@ -1,9 +1,9 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.112.139.98:1080,103.112.139.98,ID,1508,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798410008
-socks5://103.18.78.156:1080,103.213.131.231,ID,5451,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798410017
-socks5://103.191.218.119:69,103.191.218.119,ID,3299,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798410017
-socks5://103.236.190.197:1080,103.236.188.103,ID,4716,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798410007
-socks5://202.6.233.59:7878,202.6.233.59,ID,4123,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798410098
-socks5://27.112.79.97:1080,27.112.79.97,ID,1328,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798410053
-socks5://45.198.20.28:1080,45.198.20.28,ID,3401,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798409977
+socks5://103.103.146.149:7080,103.103.146.161,ID,5797,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798440098
+socks5://103.134.220.114:1080,103.134.220.78,ID,4250,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798440100
+socks5://103.36.11.18:8199,103.36.11.18,ID,4475,1048576,10344.13,0.811,ok,,1798440047
+socks5://103.39.49.101:1082,103.39.49.101,ID,2272,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798440047
+socks5://110.76.144.112:1080,110.76.144.112,ID,4305,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798440092
+socks5://36.93.226.203:1080,36.93.226.203,ID,4088,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798440133
+socks5://43.252.238.252:69,103.18.77.156,ID,1164,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1798440126
