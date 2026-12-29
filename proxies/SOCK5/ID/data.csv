@@ -1,8 +1,10 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.142.255.32:1080,103.142.255.39,ID,5608,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497477
-socks5://103.18.78.156:1080,103.213.131.231,ID,5574,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798497457
-socks5://110.76.144.112:1080,110.76.144.112,ID,2692,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497438
-socks5://157.10.97.91:1080,157.10.97.91,ID,2670,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798497483
-socks5://43.252.238.252:69,103.18.77.156,ID,3409,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497471
-socks5://45.198.20.28:1080,45.198.20.28,ID,4694,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798497425
+socks5://103.189.63.149:53053,103.189.63.149,ID,2826,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798528673
+socks5://103.191.218.119:69,103.191.218.119,ID,5785,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528713
+socks5://103.236.190.197:1080,103.236.188.103,ID,5362,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528705
+socks5://103.25.208.172:2021,103.25.209.202,ID,3667,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528694
+socks5://165.101.43.43:1080,165.101.43.43,ID,2683,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528741
+socks5://199.180.129.49:1080,199.180.129.49,ID,5062,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798528752
+socks5://36.92.193.99:1080,36.92.193.99,ID,2265,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528698
+socks5://9.154.253.201:1080,9.154.253.201,ID,3008,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528714

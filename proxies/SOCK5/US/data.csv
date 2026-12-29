@@ -1,14 +1,13 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,283,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497442
-socks5://141.148.8.171:1080,141.148.8.171,US,1379,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497483
-socks5://142.190.83.132:1080,142.190.83.132,US,7946,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798497458
-socks5://164.152.122.199:19100,23.129.64.224,US,5916,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497434
-socks5://192.169.140.98:45739,192.169.140.98,US,503,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497485
-socks5://201.4.65.79:46266,191.44.71.166,US,2551,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497441
-socks5://202.78.167.58:9050,185.220.101.15,US,12440,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1798497453
-socks5://209.97.150.167:1080,2604:a880:800:c1::17c:9001,US,320,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497425
-socks5://24.240.201.212:1080,24.240.201.212,US,624,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497470
-socks5://45.61.188.134:44499,2605:6404:18a:6984:8360:603a:a6cc:36d1,US,432,1048576,1947.62,4.307,ok,,1798497417
-socks5://64.62.182.172:1080,64.62.182.170,US,389,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798497417
-socks5://67.204.153.223:1080,67.204.153.223,US,1848,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798497448
+socks5://132.148.82.125:45605,192.169.136.66,US,591,0,,,speed_failed,curl: (56) Recv failure: Connection reset by peer,1798528758
+socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,405,1048576,749.24,11.196,ok,,1798528698
+socks5://141.148.8.171:1080,141.148.8.171,US,119,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528738
+socks5://142.190.83.132:1080,142.190.83.132,US,594,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528714
+socks5://158.101.8.92:1080,147.90.234.213,US,5253,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798528681
+socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,259,1048576,203.44,41.235,ok,,1798528682
+socks5://209.97.150.167:1080,2604:a880:800:c1::17c:9001,US,340,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798528682
+socks5://45.61.188.134:44499,45.61.188.134,US,5257,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798528673
+socks5://64.62.182.172:1080,64.62.182.170,US,486,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528673
+socks5://66.231.128.103:1080,66.231.128.103,US,5450,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1798528713
+socks5://67.204.153.223:1080,67.204.153.223,US,3755,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798528701
