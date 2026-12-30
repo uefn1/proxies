@@ -1,3 +1,0 @@
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://83.171.249.38:1080,2a02:c206:3008:9700::1,FR,841,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798574971
