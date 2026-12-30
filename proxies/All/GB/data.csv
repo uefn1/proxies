@@ -1,5 +1,5 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://57.128.249.250:9052,31.58.214.214,GB,912,1048576,1406.91,5.962,ok,,1798612436
-socks5://134.209.29.120:1080,2a03:b0c0:1:e0::9c:7001,GB,592,0,,,speed_failed,curl: (35) Send failure: Broken pipe,1798612485
-socks5://157.90.113.23:9052,31.58.214.139,GB,1554,1048576,2314.25,3.625,ok,,1798612492
+socks5://134.209.29.120:1080,2a03:b0c0:1:e0::9c:7001,GB,621,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798659387
+socks5://157.90.113.23:9052,31.58.214.208,GB,758,1048576,1240.21,6.764,ok,,1798659394
+socks5://81.168.119.85:443,2001:1b40:5000:90::5fb0:4d54,GB,764,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798659351

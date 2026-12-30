@@ -1,5 +1,6 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.176.187.228:9090,103.176.187.228,IN,7079,1048576,8941.95,0.938,ok,,1798612465
-socks5://139.59.1.14:1080,2400:6180:100:d0::40c:2001,IN,1587,1048576,2790.21,3.006,ok,,1798612473
-socks5://82.180.146.251:10800,82.180.146.251,IN,4717,0,,,speed_failed,curl: (28) Operation timed out after 30001 milliseconds with 115761 out of 1048576 bytes received,1798612427
+socks5://103.176.187.228:9090,103.176.187.228,IN,4613,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798659366
+socks5://139.59.1.14:1080,2400:6180:100:d0::40c:2001,IN,1295,1048576,2948.90,2.845,ok,,1798659375
+socks5://148.230.66.125:1080,148.230.66.125,IN,7246,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798659614
+socks5://82.180.146.251:10800,82.180.146.251,IN,1823,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798659325

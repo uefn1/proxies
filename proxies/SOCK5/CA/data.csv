@@ -1,4 +1,4 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://159.203.61.169:1080,2604:a880:cad:d0::245:5001,CA,240,1048576,368.73,22.750,ok,,1798612818
-socks5://70.38.101.182:40000,104.28.246.50,CA,4248,1048576,3133.51,2.677,ok,,1798612816
+socks5://149.248.18.106:1080,2607:9000:600:35::d001,CA,6587,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798659718
+socks5://159.203.61.169:1080,2604:a880:cad:d0::245:5001,CA,306,1048576,327.52,25.612,ok,,1798659720
