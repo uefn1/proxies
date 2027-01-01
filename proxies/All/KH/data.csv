@@ -1,7 +1,5 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.197.241.209:1080,103.197.241.209,KH,3505,0,,,speed_failed,curl: (28) Connection timed out after 8001 milliseconds,1798746798
-socks5://103.197.243.244:1080,103.197.243.244,KH,8085,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798746905
-socks5://103.239.52.100:1080,103.239.52.100,KH,3718,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1798746828
-socks5://111.67.103.162:1080,111.67.103.162,KH,5699,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798747002
-socks5://203.189.152.79:1080,203.189.152.79,KH,2584,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798746848
+socks5://103.197.243.244:1080,103.197.243.244,KH,3179,1048576,5432.50,1.544,ok,,1798786801
+socks5://103.216.49.147:1080,103.216.49.147,KH,3827,1048576,7374.00,1.138,ok,,1798786739
+socks5://203.189.155.68:1080,203.189.155.68,KH,3661,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798786762

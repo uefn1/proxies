@@ -1,7 +1,4 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://152.70.237.238:3128,2a09:bac5:4734:1482::20b:ae,KR,6628,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798746833
-socks5://121.169.46.116:1090,121.169.46.116,KR,1545,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798746822
-socks5://152.70.237.238:3128,2a09:bac5:4734:1482::20b:ae,KR,6720,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798746870
-socks5://158.247.231.94:1080,158.247.231.94,KR,957,0,,,speed_failed,curl: (97) Received invalid version in initial SOCKS5 response.,1798747029
-socks5://183.106.215.208:1080,59.24.42.101,KR,1541,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798746798
+socks5://121.169.46.116:1090,121.169.46.116,KR,6721,1048576,11750.25,0.714,ok,,1798786717
+socks5://152.67.221.233:8008,104.28.239.60,KR,7872,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798786814
