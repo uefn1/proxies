@@ -1,10 +1,7 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://103.103.146.149:7080,103.103.146.161,ID,4005,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798786745
-socks5://103.158.97.243:1080,103.158.97.243,ID,4821,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1798786766
-socks5://103.18.78.157:1080,103.213.131.231,ID,6740,1048576,3129.42,2.681,ok,,1798786739
-socks5://103.189.63.149:53053,103.189.63.149,ID,5136,1048576,7666.22,1.094,ok,,1798786695
-socks5://103.191.218.119:69,103.191.218.119,ID,5684,1048576,9672.87,0.867,ok,,1798786759
-socks5://223.25.109.163:8199,223.25.109.163,ID,7371,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798786761
-socks5://223.25.109.74:8199,223.25.109.74,ID,1919,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798786780
-socks5://36.93.226.203:1080,36.93.226.203,ID,1823,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798786781
+socks5://103.131.104.125:10800,103.131.104.125,ID,5916,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798833368
+socks5://103.191.218.91:8199,103.191.218.91,ID,1368,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798833355
+socks5://223.25.109.163:8199,223.25.109.163,ID,4628,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798833329
+socks5://36.93.226.203:1080,36.93.226.203,ID,4664,0,,,speed_failed,curl: (7) Failed to connect to speed.cloudflare.com port 443 via 36.93.226.203 after 1219 ms: Could not connect to server,1798833349
+socks5://9.154.253.201:1080,9.154.253.201,ID,3529,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798833330
