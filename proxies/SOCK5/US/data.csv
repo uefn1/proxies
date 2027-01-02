@@ -1,10 +1,11 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,134,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798833655
-socks5://204.8.189.118:1080,204.8.189.118,US,2644,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798833630
-socks5://206.246.26.1:1080,69.27.128.209,US,4541,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798833662
-socks5://209.97.150.167:1080,2604:a880:800:c1::17c:9001,US,383,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798833639
-socks5://47.85.13.198:1080,47.85.13.198,US,6249,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798833693
-socks5://64.62.182.172:1080,64.62.182.170,US,3307,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1798833630
-socks5://67.210.146.50:11080,67.210.146.50,US,3650,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798833649
-socks5://8.40.19.133:1080,8.40.19.133,US,5836,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798833671
+socks5://115.236.37.105:2411,128.14.94.40,US,1999,0,,,speed_failed,curl: (97) Recv failure: Connection reset by peer,1798871410
+socks5://138.68.60.8:1080,2604:a880:2:d0::2185:9001,US,262,1048576,458.05,18.314,ok,,1798871353
+socks5://198.199.86.11:1080,2604:a880:400:d0::1739:6001,US,284,1048576,646.60,12.973,ok,,1798871337
+socks5://24.240.201.212:1080,24.240.201.212,US,7619,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798871380
+socks5://38.172.125.42:1080,38.172.125.42,US,7476,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798871327
+socks5://47.252.47.39:1080,47.252.47.39,US,239,1048576,332.29,25.245,ok,,1798871372
+socks5://67.204.153.223:1080,67.204.153.223,US,7933,0,,,speed_failed,curl: (28) Connection timed out after 8002 milliseconds,1798871359
+socks5://72.131.213.139:1080,72.131.213.139,US,5361,1048576,1459.72,5.747,ok,,1798871361
+socks5://8.40.19.133:1080,8.40.19.133,US,186,1048576,10008.01,0.838,ok,,1798871368

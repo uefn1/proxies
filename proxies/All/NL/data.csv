@@ -1,6 +1,6 @@
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
 proxy,exit_ip,country_code,latency_ms,download_bytes,download_ms,download_mbps,status,error,checked_at_unix
-socks4://37.18.73.60:5566,192.42.116.67,NL,1401,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798833277
-socks5://157.90.113.23:9052,62.105.223.82,NL,2777,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798833330
-socks5://5.255.97.22:1080,5.255.97.22,NL,1774,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798833291
-socks5://57.128.249.250:9052,143.20.64.246,NL,3563,0,,,speed_failed,curl: (22) The requested URL returned error: 403,1798833325
+socks5://217.12.209.4:1080,217.12.209.4,NL,891,1048576,4565.73,1.837,ok,,1798871011
+socks5://43.242.227.10:9051,185.246.188.140,NL,3129,1048576,3452.48,2.430,ok,,1798871010
+socks5://5.255.117.250:1080,5.255.117.250,NL,738,0,,,speed_failed,curl: (97) cannot complete SOCKS5 connection to speed.cloudflare.com. (3),1798870956
+socks5://5.255.97.22:1080,5.255.97.22,NL,2192,1048576,3382.94,2.480,ok,,1798870985
